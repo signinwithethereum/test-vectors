@@ -281,5 +281,69 @@
             "https://service.org/login",
             ":not_a_rfc3986_valid_uri_"
         ]
+    },
+    "address too short": {
+        "domain": "service.org",
+        "address": "0xe5A12547fe4E872D192E3eCecb76F2Ce1aeA494",
+        "statement": "I accept the ServiceOrg Terms of Service: https://service.org/tos",
+        "uri": "https://service.org/login",
+        "version": "1",
+        "chainId": 1,
+        "nonce": "12341234",
+        "issuedAt": "2022-03-17T12:45:13.610Z",
+        "expirationTime": "2023-03-17T12:45:13.610Z",
+        "notBefore": "2022-03-17T12:45:13.610Z",
+        "requestId": "some_id",
+        "resources": [
+            "https://service.org/login"
+        ]
+    },
+    "address too long": {
+        "domain": "service.org",
+        "address": "0xe5A12547fe4E872D192E3eCecb76F2Ce1aeA49460",
+        "statement": "I accept the ServiceOrg Terms of Service: https://service.org/tos",
+        "uri": "https://service.org/login",
+        "version": "1",
+        "chainId": 1,
+        "nonce": "12341234",
+        "issuedAt": "2022-03-17T12:45:13.610Z",
+        "expirationTime": "2023-03-17T12:45:13.610Z",
+        "notBefore": "2022-03-17T12:45:13.610Z",
+        "requestId": "some_id",
+        "resources": [
+            "https://service.org/login"
+        ]
+    },
+    "address contains non-hex character": {
+        "domain": "service.org",
+        "address": "0xe5A12547fe4E872D192E3eCecb76F2Ce1aeG4946",
+        "statement": "I accept the ServiceOrg Terms of Service: https://service.org/tos",
+        "uri": "https://service.org/login",
+        "version": "1",
+        "chainId": 1,
+        "nonce": "12341234",
+        "issuedAt": "2022-03-17T12:45:13.610Z",
+        "expirationTime": "2023-03-17T12:45:13.610Z",
+        "notBefore": "2022-03-17T12:45:13.610Z",
+        "requestId": "some_id",
+        "resources": [
+            "https://service.org/login"
+        ]
+    },
+    "nonce with non-alphanumeric characters": {
+        "domain": "service.org",
+        "address": "0xe5A12547fe4E872D192E3eCecb76F2Ce1aeA4946",
+        "statement": "I accept the ServiceOrg Terms of Service: https://service.org/tos",
+        "uri": "https://service.org/login",
+        "version": "1",
+        "chainId": 1,
+        "nonce": "12345_789",
+        "issuedAt": "2022-03-17T12:45:13.610Z",
+        "expirationTime": "2023-03-17T12:45:13.610Z",
+        "notBefore": "2022-03-17T12:45:13.610Z",
+        "requestId": "some_id",
+        "resources": [
+            "https://service.org/login"
+        ]
     }
 }
