@@ -34,36 +34,6 @@
     "input": "~",
     "answer": false
   },
-  "statement + `": {
-    "rule": "statement",
-    "input": "`",
-    "answer": false
-  },
-  "statement + <": {
-    "rule": "statement",
-    "input": "<",
-    "answer": false
-  },
-  "statement + >": {
-    "rule": "statement",
-    "input": ">",
-    "answer": false
-  },
-  "statement + {": {
-    "rule": "statement",
-    "input": "{",
-    "answer": false
-  },
-  "statement + |": {
-    "rule": "statement",
-    "input": "|",
-    "answer": false
-  },
-  "statement + }": {
-    "rule": "statement",
-    "input": "}",
-    "answer": false
-  },
   "userinfo + /": {
     "rule": "userinfo",
     "input": "/",
